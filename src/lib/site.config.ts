@@ -203,8 +203,7 @@ export type SiteConfig = {
 export const siteConfig: SiteConfig = {
   name: 'Thomas Paine PTA',
   tagline: 'Urbana, Illinois',
-  mission:
-    'This web address, tpainepta.org, was registered for Thomas Paine PTA in Urbana, Illinois.',
+  mission: 'Awaiting information from the charity.',
   donationUrl: '',
   volunteerUrl: '',
   description:
