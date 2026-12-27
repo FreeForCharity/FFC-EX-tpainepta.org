@@ -212,8 +212,8 @@ export const siteConfig: SiteConfig = {
     'This web address, tpainepta.org, was registered for Thomas Paine PTA in Urbana, Illinois.',
   shortDescription:
     'This web address, tpainepta.org, was registered for Thomas Paine PTA in Urbana, Illinois.',
-  // The project address until this repository serves the domain itself (public/CNAME).
-  url: 'https://freeforcharity.github.io',
+  // Served at its own domain, named in public/CNAME.
+  url: 'https://tpainepta.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['nonprofit', 'charity', 'Thomas Paine PTA'],
